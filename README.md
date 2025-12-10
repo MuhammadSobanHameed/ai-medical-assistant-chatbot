@@ -4,6 +4,8 @@
 This project is an **AI-powered medical assistant chatbot** designed to help collect patient information, provide symptom-related insights, and support clinical workflows.  
 It uses **LLMs**, **Python**, and a simple graphical interface to simulate an intelligent healthcare consultation assistant.
 
+You Can visit at https://ai-assistant.zaryans.net/.
+
 ---
 
 ## 🌟 Features
