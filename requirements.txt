@@ -1,0 +1,7 @@
+reportlab
+streamlit
+openai
+speechrecognition
+gTTS
+pyttsx3
+pygame
